@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">StudyMate</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">LOGIN</string>
+    <string name="signup_text">Don\'t have an account? Sign Up</string>
+    <string name="forgot_password">Forgot Password?</string>
+        <!-- Add these lines -->
+        <string name="back">Back</string>
+        <string name="add_new_task">Add New Task</string>
+        <string name="studymate_logo">StudyMate Logo</string>
+    <string name="add_task">Add Task</string>
+
+        <!-- Add these missing string resources -->
+        <string name="tasks">Tasks</string>
+        <string name="planner">Planner</string>
+        <string name="progress">Progress</string>
+        <string name="profile">Profile</string>
+        <string name="study_mode">Study Mode</string>
+        <string name="arrow_forward">Arrow forward</string>
+    <!-- ... other strings ... -->
+    <string name="profile_picture_description">User\'s profile picture</string>
+
+
+
+</resources>
